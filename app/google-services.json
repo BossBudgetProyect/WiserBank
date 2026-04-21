@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434334543532",
+    "project_id": "wiserbank",
+    "storage_bucket": "wiserbank.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434334543532:android:fc686168930cf0f0837909",
+        "android_client_info": {
+          "package_name": "com.example.wiser_bank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBG_D2LKfz4o7JcgCGWGM6xRm1O0Bc_izk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
